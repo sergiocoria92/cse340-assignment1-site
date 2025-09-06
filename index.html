@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Konik Marketplace | Assignment 1</title>
+  <meta name="description" content="Konik — a simple local buy & sell marketplace. Frontend for Assignment 1." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.ico" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="./">Konik</a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navmenu" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul id="navmenu" class="nav-menu">
+        <li><a href="./">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-inner">
+        <h1>Buy & Sell Locally—Fast</h1>
+        <p>Konik helps neighbors trade safely and quickly. Post a listing in seconds, chat, and meet at a trusted location.</p>
+        <a class="btn" href="#features">Explore features</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+  <img src="./assets/konik.png" alt="Konik preview" class="hero-img">
+</div>
+
+        <!-- Option B: replace with your own image in /assets and uncomment:
+        <img src="assets/market-hero.jpg" alt="People buying and selling locally" />
+        -->
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features container">
+      <h2>Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Quick Listings</h3>
+          <p>Title, price, photos, and category—publish in under a minute.</p>
+        </article>
+        <article class="card">
+          <h3>Verified Profiles</h3>
+          <p>Buyer & seller profiles with optional verification for extra trust.</p>
+        </article>
+        <article class="card">
+          <h3>Ratings & Reviews</h3>
+          <p>See community feedback before you deal. Report suspicious activity.</p>
+        </article>
+        <article class="card">
+          <h3>Smart Search & Filters</h3>
+          <p>Search by keyword, category, price range, and distance.</p>
+        </article>
+        <article class="card">
+          <h3>Photo Gallery</h3>
+          <p>Upload multiple images per listing to showcase your item clearly.</p>
+        </article>
+        <article class="card">
+          <h3>Map-Ready Listings</h3>
+          <p>Location hints to coordinate safe meetups at public places.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works" class="features container">
+      <h2>How it works</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>1) Create your account</h3>
+          <p>Set up a profile so others can recognize and review you.</p>
+        </article>
+        <article class="card">
+          <h3>2) Post a listing</h3>
+          <p>Add photos, set a price, choose a category, and publish.</p>
+        </article>
+        <article class="card">
+          <h3>3) Chat & meet safely</h3>
+          <p>Coordinate in-app and meet at a public, well-lit place.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <form class="form" action="#" method="post" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name">
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us about your request or feedback"></textarea>
+        </div>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Konik. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
